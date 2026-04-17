@@ -1,0 +1,6 @@
+{
+  "name": "SkyCast",
+  "description": "An automated weather app that provides today's temperature and smart clothing suggestions based on your location.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}
